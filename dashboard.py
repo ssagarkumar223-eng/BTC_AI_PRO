@@ -2,6 +2,8 @@ import streamlit as st
 import ccxt
 import pandas as pd
 import plotly.graph_objects as go
+st.title("BTC AI PRO TEST")
+st.success("streamlit is working!")
 
 from signal_engine import detect_structure, generate_trade_signal
 
