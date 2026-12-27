@@ -446,5 +446,5 @@ def dashboard():
 
         st.error(f"Dashboard Error: {e}")
 
-
+st.write("BTC AI PRO DASHBOARD STARTED")
 dashboard()
